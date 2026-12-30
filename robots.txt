@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dugi004-star.github.io/wish-tree-2027/sitemap.xml
